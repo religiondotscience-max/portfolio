@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "e-commerce-platform",
+      "description": "A screenshot of an e-commerce website homepage.",
+      "imageUrl": "https://images.unsplash.com/photo-1577333715735-8fcb0359d906?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxlLWNvbW1lcmNlJTIwd2Vic2l0ZXxlbnwwfHx8fDE3NTkwMjA3Njh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "e-commerce website"
+    },
+    {
+      "id": "data-dashboard",
+      "description": "A dashboard with various charts and graphs.",
+      "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkYXRhJTIwZGFzaGJvYXJkfGVufDB8fHx8MTc1ODk1NDU4OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data dashboard"
+    },
+    {
+      "id": "task-app",
+      "description": "A Kanban board view of a task management application.",
+      "imageUrl": "https://images.unsplash.com/photo-1611224923853-80b023f02d71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0YXNrJTIwbWFuYWdlbWVudHxlbnwwfHx8fDE3NTkwMzY1Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "task management"
+    },
+    {
+      "id": "blog-platform",
+      "description": "The homepage of a clean, modern blog.",
+      "imageUrl": "https://images.unsplash.com/photo-1519419166318-4f5c601b8e6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxibG9nJTIwd2Vic2l0ZXxlbnwwfHx8fDE3NTkwMzY1Mjh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blog website"
+    }
+  ]
+}
